@@ -12,6 +12,14 @@ My goal is to create something useful for my family and, eventually, share it wi
 
 Feedback, suggestions, and collaboration are welcome.
 
+## Video
+
+[![Watch the one-minute video](video/preview.png)](video/khmer-translator-promo.mp4)
+
+One minute, with sound. Click the picture to watch. The screens are real recordings from the Fire Max 11 in airplane mode, played in real time. The sentences were picked because the app translated them correctly, and it still makes mistakes.
+
+Khmer speech: [DDD-Cambodia corpus](https://huggingface.co/datasets/KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate) by Digital Divide Data (CC BY-SA 4.0). The English speaker and the narrator are computer voices (Kokoro). The app's own English voice is Piper.
+
 ## Screenshots
 
 Current screens on the Fire Max 11, showing test sentences.
