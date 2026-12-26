@@ -14,11 +14,11 @@ Feedback, suggestions, and collaboration are welcome.
 
 ## Video
 
-https://github.com/user-attachments/assets/2d3369ca-a649-441b-9cf4-1579efe75cfa
+https://github.com/user-attachments/assets/6bb5d3ca-fe62-4edf-b905-b2239274625c
 
-One minute, with sound ([download](https://github.com/Cgerrells/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)). The screens are real recordings from the Fire Max 11 in airplane mode, played in real time. The sentences were picked because the app translated them correctly, and it still makes mistakes.
+Two minutes, with sound ([download](https://github.com/Cgerrells/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)). It opens with a drawn example of a conversation using headphones. That part uses the app's real translations and voices, with the waits shortened. After that, the screens are real recordings from the Fire Max 11, and the translation scenes marked "Real time" are not sped up. The sentences were picked because the app translated them correctly, and it still makes mistakes.
 
-Khmer speech: [DDD-Cambodia corpus](https://huggingface.co/datasets/KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate) by Digital Divide Data (CC BY-SA 4.0). The English speaker and the narrator are computer voices (Kokoro). The app's own English voice is Piper.
+Khmer speech: [DDD-Cambodia corpus](https://huggingface.co/datasets/KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate) by Digital Divide Data (CC BY-SA 4.0). The app's Khmer voice is khmer-tts-female-v2 by sengtha (CC BY-SA 4.0), and its English voice is Piper. The English speaker and the narrator are computer voices (Kokoro).
 
 ## Screenshots
 
