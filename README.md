@@ -1,6 +1,6 @@
 # Offline Khmer ↔ English Voice Translator
 
-I'm developing a completely offline Khmer-English voice translation application for the Amazon Fire Max 11 tablet.
+I'm developing a completely offline Khmer-English voice translation application for Android. I test it on an Amazon Fire Max 11 tablet and a Samsung Galaxy S26 Ultra phone.
 
 This project started as a way to help my family communicate more easily across a language barrier.
 
@@ -14,15 +14,29 @@ Feedback, suggestions, and collaboration are welcome.
 
 ## Video
 
-https://github.com/user-attachments/assets/6bb5d3ca-fe62-4edf-b905-b2239274625c
+https://github.com/user-attachments/assets/57e09cce-fb06-40ae-ad5a-1ba2b05f883e
 
-Two minutes, with sound ([download](https://github.com/Cgerrells/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)). It opens with a drawn example of a conversation using headphones. That part uses the app's real translations and voices, with the waits shortened. After that, the screens are real recordings from the Fire Max 11, and the translation scenes marked "Real time" are not sped up. The sentences were picked because the app translated them correctly, and it still makes mistakes.
+Just under three minutes, with sound ([download](https://github.com/Cgerrells/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)). It opens with a drawn example of a conversation using headphones, then shows the app on a phone: the face-to-face view, and fixing a line. The drawn scenes use the app's real voices, with the waits shortened. The phone pictures are the app's own screens with example sentences, not a live recording. After that, the screens are real recordings from the Fire Max 11, and the translation scenes marked "Real time" are not sped up. The sentences were picked because the app translated them correctly, except the one that shows how to fix a line. It still makes mistakes.
 
 Khmer speech: [DDD-Cambodia corpus](https://huggingface.co/datasets/KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate) by Digital Divide Data (CC BY-SA 4.0). The app's Khmer voice is khmer-tts-female-v2 by sengtha (CC BY-SA 4.0), and its English voice is Piper. The English speaker and the narrator are computer voices (Kokoro).
 
+## New in the latest test version
+
+- **Face-to-face view:** lay the phone between two people. Each side of the screen faces its own reader and has its own talk button. You can turn it on and off.
+- **Fix a line:** when a translation is wrong, type or say what it really means. The app remembers that sentence and uses your words the next time it hears it.
+- **What I've learned:** a list of every fix. It stays on the device, and you can remove any of it.
+
 ## Screenshots
 
-Current screens on the Fire Max 11, showing test sentences.
+### On a phone
+
+Example sentences, drawn by the app at the size of a Galaxy S26 Ultra screen.
+
+<img src="screenshots/phone-conversation.png" alt="A conversation on the phone" width="250"> <img src="screenshots/phone-face-to-face.png" alt="The face-to-face view: the top half is turned round for the person across the table" width="250"> <img src="screenshots/phone-fix.png" alt="Fixing the meaning of a line" width="250">
+
+### On the tablet
+
+Screens from the Fire Max 11, showing test sentences.
 
 ![Start screen](screenshots/start.png)
 
