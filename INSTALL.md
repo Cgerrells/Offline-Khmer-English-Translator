@@ -1,5 +1,7 @@
 # Install Khmer Translator
 
+**English** · [ខ្មែរ](INSTALL.km.md)
+
 One file. Download it, tap **Install**, open it. The app sets itself up.
 
 > **📴 Works completely offline.** You need the internet once, for the download. After that: no Wi-Fi, no mobile data, no SIM card and no account.

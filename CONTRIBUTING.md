@@ -1,5 +1,7 @@
 # How to help
 
+**English** · [ខ្មែរ](CONTRIBUTING.km.md)
+
 Thank you for wanting to help. You don't need to be a programmer: **people who speak Khmer can help the most.**
 
 ## Without programming

@@ -1,5 +1,7 @@
 # How it works
 
+**English** · [ខ្មែរ](HOW-IT-WORKS.km.md)
+
 Technical layout of the two versions.
 
 > **📴 Everything below runs on the device, with no Wi-Fi and no mobile data.** The app doesn't even have Android's internet permission, so it can't go online.

@@ -1,5 +1,7 @@
 # How to use Khmer Translator
 
+**English** · [ខ្មែរ](GUIDE.km.md)
+
 The app listens to people talking near the device and translates both ways: Khmer into English, and English into Khmer. It works out the language of each sentence by itself. Everything stays on the device.
 
 > **Translations can be wrong.** They are often helpful, but they can be incomplete, wrong, or credited to the wrong person, above all with noise or several people talking at once. Don't rely on the app for anything important (medical, legal, money or safety) without a human interpreter.

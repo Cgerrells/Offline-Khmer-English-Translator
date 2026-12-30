@@ -1,5 +1,7 @@
 # Privacy
 
+**English** · [ខ្មែរ](PRIVACY.km.md)
+
 **Nothing you say is sent to anyone by this app.** It has no permission to use the internet. There is no account, no advertising and no tracking, and the author receives nothing from it. This page describes version 1.0 for Android.
 
 ## What the app uses

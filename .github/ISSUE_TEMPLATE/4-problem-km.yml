@@ -1,0 +1,49 @@
+name: មានបញ្ហា (ភាសាខ្មែរ)
+description: ដំឡើងមិនបាន បិទខ្លួនឯង គ្មានសំឡេង យឺត ឬបញ្ហាផ្សេងទៀត
+title: "Problem (ខ្មែរ): "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        អរគុណ។ [ទំព័រដំឡើង](https://github.com/Cgerrells/Offline-Khmer-English-Translator/blob/main/INSTALL.km.md) មានដំណោះស្រាយសម្រាប់បញ្ហាដែលជួបញឹកញាប់។
+
+        **អ្នកគ្រប់គ្នាអាចមើលឃើញរបាយការណ៍នេះ** ដូច្នេះសូមបិទបាំងឈ្មោះ និងការសន្ទនាឯកជនក្នុងរូបថតអេក្រង់។ អ្នកអាចសរសេរជាភាសាខ្មែរ ឬអង់គ្លេស។
+  - type: textarea
+    id: what
+    attributes:
+      label: តើមានអ្វីកើតឡើង?
+      description: តើអ្នកបានធ្វើអ្វី? តើអ្នករំពឹងថានឹងមានអ្វីកើតឡើង? តើមានអ្វីកើតឡើងជំនួសវិញ? សូមចម្លងសារដែលបង្ហាញលើអេក្រង់ បើមាន។
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: ឧបករណ៍ណា?
+      placeholder: ឧទាហរណ៍ Samsung Galaxy S26 Ultra, Android 16
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: កំណែណា?
+      options:
+        - កំណែសម្រាប់ថេប្លេត (Tablet)
+        - កំណែសម្រាប់ទូរស័ព្ទ (Phone)
+        - មិនប្រាកដ (Not sure)
+        - ខ្ញុំបង្កើតវាដោយខ្លួនឯង (I built it myself)
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: ញឹកញាប់ប៉ុណ្ណា?
+      options:
+        - រាល់ពេល (Every time)
+        - ពេលខ្លះ (Sometimes)
+        - ម្ដង (Once)
+  - type: textarea
+    id: more
+    attributes:
+      label: មានអ្វីផ្សេងទៀតទេ?
+      description: ឧទាហរណ៍ កាសស្ដាប់ត្រចៀក ទំហំទំនេរ ឬរូបថតអេក្រង់។

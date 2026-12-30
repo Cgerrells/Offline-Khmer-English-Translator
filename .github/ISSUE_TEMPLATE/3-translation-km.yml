@@ -1,0 +1,50 @@
+name: ការបកប្រែខុស (ភាសាខ្មែរ)
+description: កម្មវិធីស្ដាប់ខុស ឬបកប្រែខុស
+title: "Translation (ខ្មែរ): "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        អរគុណ។ **អ្នកគ្រប់គ្នាអាចមើលឃើញរបាយការណ៍នេះ** ដូច្នេះសូមកុំដាក់ការសន្ទនាឯកជន ឈ្មោះ ឬសំឡេងថត។ អ្នកអាចប្រើប្រយោគដែលគិតឡើងថ្មី ដែលបង្ហាញកំហុសដូចគ្នា។ អ្នកអាចសរសេរជាភាសាខ្មែរ ឬអង់គ្លេស។
+  - type: dropdown
+    id: direction
+    attributes:
+      label: បកប្រែពីភាសាណាទៅភាសាណា?
+      options:
+        - ពីខ្មែរទៅអង់គ្លេស (Khmer to English)
+        - ពីអង់គ្លេសទៅខ្មែរ (English to Khmer)
+        - កម្មវិធីជ្រើសភាសាខុស (wrong language)
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: តើបាននិយាយអ្វី?
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: តើកម្មវិធីបានបង្ហាញអ្វី?
+      description: ការបកប្រែ និងអត្ថបទនៅខាងក្រោមវា បើអ្នកមើលឃើញ។
+    validations:
+      required: true
+  - type: textarea
+    id: meant
+    attributes:
+      label: តើវាគួរតែបកប្រែដូចម្ដេច?
+  - type: dropdown
+    id: version
+    attributes:
+      label: កំណែណា?
+      options:
+        - កំណែសម្រាប់ថេប្លេត (Tablet)
+        - កំណែសម្រាប់ទូរស័ព្ទ (Phone)
+        - មិនប្រាកដ (Not sure)
+    validations:
+      required: true
+  - type: textarea
+    id: around
+    attributes:
+      label: មានអ្វីផ្សេងទៀតទេ?
+      description: ឧទាហរណ៍ ឧបករណ៍របស់អ្នក សំឡេងរំខាន មានមនុស្សច្រើននាក់និយាយ ឬអ្នកនិយាយនៅឆ្ងាយប៉ុណ្ណា។
