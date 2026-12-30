@@ -6,10 +6,10 @@ Thank you for wanting to help. You don't need to be a programmer: **people who s
 
 ## Without programming
 
-- **Try it and tell me what went wrong.** Use the [report form](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose). There is one for wrong translations and one for other problems.
+- **Try it and tell me what went wrong.** Use the [report form](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/issues/new/choose). There is one for wrong translations and one for other problems.
 - **Check the Khmer.** Is the wording natural? Is the voice clear? Which everyday words does it miss?
 - **Try another device.** Only a Fire Max 11 with LineageOS and a Galaxy S26 Ultra have been tested. "It works on my…" is useful too.
-- **Share ideas or experience** in [Discussions](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions), especially about open Khmer data, small models, and several people talking at once.
+- **Share ideas or experience** in [Discussions](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/discussions), especially about open Khmer data, small models, and several people talking at once.
 
 **Please keep private things private.** Everything here is public. Don't post recordings, names or conversations of people who haven't agreed to it. A made-up sentence that shows the same mistake works just as well.
 

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        អរគុណ។ [ទំព័រដំឡើង](https://github.com/Cgerrells/Offline-Khmer-English-Translator/blob/main/INSTALL.km.md) មានដំណោះស្រាយសម្រាប់បញ្ហាដែលជួបញឹកញាប់។
+        អរគុណ។ [ទំព័រដំឡើង](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/blob/main/INSTALL.km.md) មានដំណោះស្រាយសម្រាប់បញ្ហាដែលជួបញឹកញាប់។
 
         **អ្នកគ្រប់គ្នាអាចមើលឃើញរបាយការណ៍នេះ** ដូច្នេះសូមបិទបាំងឈ្មោះ និងការសន្ទនាឯកជនក្នុងរូបថតអេក្រង់។ អ្នកអាចសរសេរជាភាសាខ្មែរ ឬអង់គ្លេស។
   - type: textarea

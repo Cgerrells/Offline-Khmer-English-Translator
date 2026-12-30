@@ -8,8 +8,8 @@
 
 | | ទាញយក | ទំហំ |
 |---|---|---|
-| **សម្រាប់ថេប្លេត** | [**KhmerTranslator-tablet.apk**](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk) | 1.1 GB |
-| **សម្រាប់ទូរស័ព្ទ** | [**KhmerTranslator-phone.apk**](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk) | 2.1 GB |
+| **សម្រាប់ថេប្លេត** | [**KhmerTranslator-tablet.apk**](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk) | 1.1 GB |
+| **សម្រាប់ទូរស័ព្ទ** | [**KhmerTranslator-phone.apk**](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk) | 2.1 GB |
 
 **តើខ្ញុំគួរយកមួយណា?** បើអ្នកមានទូរស័ព្ទទំនើបថ្មីៗដែលមានអង្គចងចាំ (RAM) 12 GB ឬច្រើនជាងនេះ សូមយក **កំណែសម្រាប់ទូរស័ព្ទ**។ កំណែនេះមានកម្មវិធីបកប្រែពីខ្មែរទៅអង់គ្លេសធំជាងមួយទៀត។ សម្រាប់ឧបករណ៍ផ្សេងទៀតទាំងអស់ រួមទាំងថេប្លេត និងទូរស័ព្ទធម្មតា សូមយក **កំណែសម្រាប់ថេប្លេត**។ បើអ្នកមិនប្រាកដ សូមយកកំណែសម្រាប់ថេប្លេត។
 
@@ -28,7 +28,7 @@
 
 ## ការដំឡើងមួយជំហានម្ដងៗ
 
-1. នៅលើឧបករណ៍ដែលអ្នកចង់ដំឡើង សូមភ្ជាប់ Wi-Fi រួចចុចទាញយក [**កំណែសម្រាប់ថេប្លេត**](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk) ឬ [**កំណែសម្រាប់ទូរស័ព្ទ**](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)។
+1. នៅលើឧបករណ៍ដែលអ្នកចង់ដំឡើង សូមភ្ជាប់ Wi-Fi រួចចុចទាញយក [**កំណែសម្រាប់ថេប្លេត**](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk) ឬ [**កំណែសម្រាប់ទូរស័ព្ទ**](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)។
 2. ពេលទាញយករួច សូមចុចលើឯកសារនោះក្នុងបញ្ជីទាញយករបស់កម្មវិធីអ៊ីនធឺណិត (browser) រួចចុច **Install** (ដំឡើង)។
 3. ចុច **Open** (បើក)។ កម្មវិធីបង្ហាញពាក្យ **Getting ready** (កំពុងរៀបចំ) ពីរបីនាទី ខណៈដែលវារៀបចំឯកសារភាសា។ បន្ទាប់មកវាចាប់ផ្ដើមដោយខ្លួនឯង។ សូមកុំបិទកម្មវិធីមុនពេលនោះ។
 
@@ -62,7 +62,7 @@
 | មិនមានអ្វីកើតឡើង ពេលមានគេនិយាយ | សូមពិនិត្យថាកម្មវិធីមានសិទ្ធិប្រើមីក្រូហ្វូន៖ **Settings › Apps › Khmer Translator › Permissions**។ |
 | កំណែសម្រាប់ទូរស័ព្ទបកប្រែមិនល្អជាងកំណែសម្រាប់ថេប្លេត | កម្មវិធីប្រើផ្នែកបកប្រែធំ តែលើឧបករណ៍ដែលមានអង្គចងចាំគ្រប់គ្រាន់ (ប្រហែល 12 GB) ប៉ុណ្ណោះ។ |
 
-នៅតែមានបញ្ហា? សូម[រាយការណ៍បញ្ហា](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose) ឬសួរនៅក្នុង[កន្លែងពិភាក្សា](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions)។ អ្វីដែលអ្នកសរសេរនៅទីនោះ អ្នកគ្រប់គ្នាអាចមើលឃើញ ដូច្នេះសូមកុំដាក់ឈ្មោះ ឬការសន្ទនាឯកជន។
+នៅតែមានបញ្ហា? សូម[រាយការណ៍បញ្ហា](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/issues/new/choose) ឬសួរនៅក្នុង[កន្លែងពិភាក្សា](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/discussions)។ អ្វីដែលអ្នកសរសេរនៅទីនោះ អ្នកគ្រប់គ្នាអាចមើលឃើញ ដូច្នេះសូមកុំដាក់ឈ្មោះ ឬការសន្ទនាឯកជន។
 
 ## ការលុបកម្មវិធីចេញ
 

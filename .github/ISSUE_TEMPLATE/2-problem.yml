@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. The [install page](https://github.com/Cgerrells/Offline-Khmer-English-Translator/blob/main/INSTALL.md#if-something-goes-wrong) has fixes for common problems.
+        Thank you. The [install page](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/blob/main/INSTALL.md#if-something-goes-wrong) has fixes for common problems.
 
         **This report is public**, so please hide names and private conversations in screenshots.
   - type: textarea

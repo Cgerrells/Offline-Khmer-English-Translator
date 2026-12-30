@@ -5,7 +5,7 @@
 <p align="center">A free Android app that listens, translates and speaks, <b>with no internet connection</b>.</p>
 
 <p align="center">
-<a href="https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest"><img src="https://img.shields.io/github/v/release/Cgerrells/Offline-Khmer-English-Translator?label=release&color=f2b84b" alt="Latest release"></a>
+<a href="https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest"><img src="https://img.shields.io/github/v/release/Gercoa-Labs/Offline-Khmer-English-Translator?label=release&color=f2b84b" alt="Latest release"></a>
 <img src="https://img.shields.io/badge/platform-Android-0b5f6b" alt="Platform: Android">
 <img src="https://img.shields.io/badge/internet-not_needed-2e7d32" alt="Internet: not needed">
 <a href="LICENSE"><img src="https://img.shields.io/badge/source-GPL--3.0-0b5f6b" alt="Source code: GPL-3.0"></a>
@@ -40,8 +40,8 @@ One file, with the language models built in. Download it, tap **Install** and op
 
 | Version | Size | Best for |
 |---|---|---|
-| **[⬇ Tablet version](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk)** | 1.1 GB | Tablets and most phones |
-| **[⬇ Phone version](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)** | 2.1 GB | Recent top-end phones with 12 GB of memory or more. Better Khmer to English. |
+| **[⬇ Tablet version](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk)** | 1.1 GB | Tablets and most phones |
+| **[⬇ Phone version](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)** | 2.1 GB | Recent top-end phones with 12 GB of memory or more. Better Khmer to English. |
 
 Not sure? Take the tablet version. The [step-by-step install guide](INSTALL.md) covers Samsung phones, updates and common problems.
 
@@ -52,7 +52,7 @@ Not sure? Take the tablet version. The [step-by-step install guide](INSTALL.md) 
 
 https://github.com/user-attachments/assets/57e09cce-fb06-40ae-ad5a-1ba2b05f883e
 
-Just under three minutes, with sound ([download](https://github.com/Cgerrells/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)).
+Just under three minutes, with sound ([download](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/raw/main/video/khmer-translator-promo.mp4)).
 
 <details>
 <summary>What is real in this video, and whose voices you hear</summary>
@@ -114,8 +114,8 @@ In an earlier test with the tablet's translator, close to the microphone, 27% of
 
 People who speak Khmer can help the most. Feedback, ideas and code are welcome.
 
-- [Report a wrong translation or a problem](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose)
-- [Ask a question or share an idea](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions)
+- [Report a wrong translation or a problem](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/issues/new/choose)
+- [Ask a question or share an idea](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/discussions)
 - [How to help](CONTRIBUTING.md)
 
 ## Built with

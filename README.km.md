@@ -17,8 +17,8 @@
 
 | ទាញយក | ទំហំ | សម្រាប់ |
 |---|---|---|
-| **[⬇ កំណែសម្រាប់ថេប្លេត](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk)** | 1.1 GB | ថេប្លេត និងទូរស័ព្ទភាគច្រើន |
-| **[⬇ កំណែសម្រាប់ទូរស័ព្ទ](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)** | 2.1 GB | ទូរស័ព្ទទំនើបថ្មីៗ ដែលមានអង្គចងចាំ (RAM) 12 GB ឬច្រើនជាងនេះ។ បកប្រែពីខ្មែរទៅអង់គ្លេសបានល្អជាង។ |
+| **[⬇ កំណែសម្រាប់ថេប្លេត](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk)** | 1.1 GB | ថេប្លេត និងទូរស័ព្ទភាគច្រើន |
+| **[⬇ កំណែសម្រាប់ទូរស័ព្ទ](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)** | 2.1 GB | ទូរស័ព្ទទំនើបថ្មីៗ ដែលមានអង្គចងចាំ (RAM) 12 GB ឬច្រើនជាងនេះ។ បកប្រែពីខ្មែរទៅអង់គ្លេសបានល្អជាង។ |
 
 បើអ្នកមិនប្រាកដ សូមយកកំណែសម្រាប់ថេប្លេត។
 
@@ -27,7 +27,7 @@
 - **[របៀបដំឡើង](INSTALL.km.md)** មួយជំហានម្ដងៗ
 - **[របៀបប្រើ](GUIDE.km.md)**៖ ការសន្ទនា កាសស្ដាប់ត្រចៀក ការនិយាយទល់មុខគ្នា ឈ្មោះ និងការកែប្រយោគ
 - **[ឯកជនភាព](PRIVACY.km.md)**៖ អ្វីដែលកម្មវិធីរក្សាទុកក្នុងឧបករណ៍
-- **[របៀបជួយគម្រោងនេះ](CONTRIBUTING.km.md)** ឬ **[រាយការណ៍បញ្ហា](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose)** ជាភាសាខ្មែរ
+- **[របៀបជួយគម្រោងនេះ](CONTRIBUTING.km.md)** ឬ **[រាយការណ៍បញ្ហា](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/issues/new/choose)** ជាភាសាខ្មែរ
 - **[របៀបដែលវាដំណើរការ](HOW-IT-WORKS.km.md)**៖ ផ្នែកបច្ចេកទេស និងពេលវេលាពីការសាកល្បង
 
 ## គួរដឹងជាមុន

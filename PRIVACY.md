@@ -43,4 +43,4 @@ GitHub hosts the download, the reports and the discussions, under [its own priva
 
 ## Questions
 
-Ask in [Discussions](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions). If a later version handles any of this differently, this page will change with it.
+Ask in [Discussions](https://github.com/Gercoa-Labs/Offline-Khmer-English-Translator/discussions). If a later version handles any of this differently, this page will change with it.
