@@ -79,6 +79,16 @@ flowchart LR
 
 The full layout of each version, with every model and the test results, is in [HOW-IT-WORKS.md](HOW-IT-WORKS.md).
 
+## Made with
+
+- **Built with:** [Flutter](https://flutter.dev), [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), [ONNX Runtime](https://github.com/microsoft/onnxruntime) and [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- **Listening:** [Sota ASR Khmer](https://huggingface.co/muyleanging/Sota-ASR-Khmer-26M-ONNX) by Ing Muyleang, [Krama ASR v3](https://huggingface.co/Nukthean/krama-asr-khmer) by Nukthean, [Parakeet](https://huggingface.co/nvidia/parakeet-tdt_ctc-110m) by NVIDIA and [Whisper](https://github.com/openai/whisper) by OpenAI
+- **Translating:** [NLLB-200](https://huggingface.co/facebook/nllb-200-distilled-600M) by Meta AI and [Hy-MT3](https://huggingface.co/tencent/Hy-MT3-1.8B) by Tencent
+- **Speaking:** [khmer-tts-female-v2](https://huggingface.co/sengtha/khmer-tts-female-v2) by sengtha and [Piper](https://github.com/rhasspy/piper) by the Rhasspy project
+- **Coding partners:** [Qwen](https://huggingface.co/Qwen/Qwen4-35B-A3B) by Alibaba's Qwen team, running on our own computers, wrote much of the code and tests. [Claude](https://claude.com/claude-code) by Anthropic planned, reviewed and wrote the rest with it.
+
+Every model, tool, voice and data set is listed with its author, link and licence in **[CREDITS.md](CREDITS.md)**.
+
 ## Source code, licences and credits
 
-The app's source code is in [`source/`](source) under the [GNU GPL v3](LICENSE). It stands on other people's work: every model, voice and data set is listed with its author and licence in [CREDITS.md](CREDITS.md). One of the translators (NLLB) may only be used non-commercially, so the download may too.
+The app's source code is in [`source/`](source) under the [GNU GPL v3](LICENSE). One of the translators (NLLB) may only be used non-commercially, so the download may too.
