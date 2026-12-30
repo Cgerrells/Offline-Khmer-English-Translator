@@ -173,9 +173,9 @@ flowchart LR
     APP <--> DATA["Names, voices, fixes,<br/>conversation: only here"]
 ```
 
-Every language file has a SHA-256 code, and the app checks it while unpacking.
+Every language file has a SHA-256 code, and the app checks it while unpacking. On an empty virtual phone in flight mode, both versions set themselves up in under a minute. Real devices may take longer.
 
-To keep the downloads small, NLLB's word list was cut from 256,206 word pieces for 200 languages to the 113,481 that Khmer and English use. We translated 970 test sentences, in both directions, with the full list and with the short one. Every translation came out exactly the same.
+To keep the downloads small, NLLB's word list was cut from 256,206 word pieces for 200 languages to the 113,481 that Khmer and English use. We translated over 1,300 test sentences, in both directions, with the full list and with the short one. All but one came out exactly the same. In that one, two words had exactly the same score, so either could have been picked.
 
 ## Source code and credits
 

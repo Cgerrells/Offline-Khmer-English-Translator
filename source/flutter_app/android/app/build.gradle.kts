@@ -50,6 +50,14 @@ android {
         }
     }
 
+    // The public downloads are for 64-bit ARM only. Flutter's --target-platform leaves the
+    // plugins' libraries for other processors in, so they are taken out here.
+    if (System.getenv("ARM64_ONLY") == "1") {
+        packaging {
+            jniLibs.excludes += listOf("lib/x86_64/**", "lib/x86/**", "lib/armeabi-v7a/**")
+        }
+    }
+
     buildTypes {
         release {
             // The permanent key when the build has it (GitHub secrets), otherwise the debug
