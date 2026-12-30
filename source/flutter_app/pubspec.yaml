@@ -1,0 +1,102 @@
+name: khmer_translator
+description: "Live Khmer to English translator"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  record: ^7.2.0
+  flutter_tts: ^4.2.5
+  shared_preferences: ^2.5.6
+  path_provider: ^2.1.7
+  wakelock_plus: ^1.8.2
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+  flutter_onnxruntime: ^1.10.0
+  sherpa_onnx: 1.13.4
+
+# sherpa_onnx 1.13.4 only asks for "1.13.4 or newer" platform packages, and the newer
+# ones (1.13.8) bundle ONNX Runtime 1.28.2, which clashes with the 1.27.0 that
+# flutter_onnxruntime needs. Keep every platform package on the same 1.13.4 release.
+dependency_overrides:
+  sherpa_onnx_android_arm64: 1.13.4
+  sherpa_onnx_android_armeabi: 1.13.4
+  sherpa_onnx_android_x86: 1.13.4
+  sherpa_onnx_android_x86_64: 1.13.4
+  sherpa_onnx_ios: 1.13.4
+  sherpa_onnx_linux: 1.13.4
+  sherpa_onnx_macos: 1.13.4
+  sherpa_onnx_windows: 1.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - assets/words/english_words.txt
+
+  # Open Font License; the licence texts are next to the fonts.
+  fonts:
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/Outfit-Regular.ttf
+        - asset: assets/fonts/Outfit-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Outfit-SemiBold.ttf
+          weight: 600
+    - family: Kantumruy Pro
+      fonts:
+        - asset: assets/fonts/KantumruyPro-Regular.ttf
+        - asset: assets/fonts/KantumruyPro-SemiBold.ttf
+          weight: 600
+    - family: Bodoni Moda
+      fonts:
+        - asset: assets/fonts/BodoniModa-Regular.ttf
+    - family: Moul
+      fonts:
+        - asset: assets/fonts/Moul-Regular.ttf

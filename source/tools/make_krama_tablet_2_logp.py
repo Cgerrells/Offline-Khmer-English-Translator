@@ -1,0 +1,11 @@
+# Run after make_krama_tablet.py: gives the tablet the near-misses of the second listener, so the app can combine both.
+# Adds output 'logp': log-probabilities of frame 0 and every frame where something may have been said (blank < 99.5%).
+import onnx,numpy as np,onnxruntime as ort,soundfile as sf,glob,time; from onnx import helper as h,numpy_helper as nh,TensorProto as TP
+g=onnx.load('krama_tablet/raw.onnx'); I=lambda n,a:g.graph.initializer.append(nh.from_array(np.asarray(a),'kz_'+n)); N=lambda op,i,o,**a:h.make_node(op,i,o,name='kz_'+o[0],**a)
+I('s1',np.int64([1])); I('s0',np.int64([0])); I('big',np.int64([2**40])); I('ax1',np.int64([1])); I('th',np.float32(np.exp(-.005))); I('m1',np.int64([-1])); I('one',np.int64(1)); I('zi',np.int64(0))
+g.graph.node.extend([N('LogSoftmax',['logits'],['kz_lp3'],axis=-1),N('Squeeze',['kz_lp3','kz_s0'],['kz_lp']),N('Squeeze',['kt_p','kz_s0'],['kz_p']),N('Gather',['kz_p','kz_zi'],['kz_b'],axis=1),N('Slice',['kz_b','kz_s1','kz_big','kz_s0'],['kz_b1']),N('Less',['kz_b1','kz_th'],['kz_k']),N('NonZero',['kz_k'],['kz_nz']),N('Reshape',['kz_nz','kz_m1'],['kz_i']),N('Add',['kz_i','kz_one'],['kz_i1']),N('Concat',['kz_s0','kz_i1'],['kz_ix'],axis=0),N('Gather',['kz_lp','kz_ix'],['logp'],axis=0)])
+g.graph.output.append(h.make_tensor_value_info('logp',TP.FLOAT,['k',4096])); onnx.save(g,'krama_tablet/raw2.onnx')
+o=ort.SessionOptions(); o.log_severity_level=3; o.intra_op_num_threads=4; o.graph_optimization_level=ort.GraphOptimizationLevel.ORT_ENABLE_BASIC; o.optimized_model_filepath='krama_tablet/encoder2.onnx'; ort.InferenceSession('krama_tablet/raw2.onnx',o,providers=['CPUExecutionProvider'])
+o=ort.SessionOptions(); o.intra_op_num_threads=4; o.log_severity_level=3; A,B=(ort.InferenceSession(f'krama_tablet/{f}.onnx',o,providers=['CPUExecutionProvider']) for f in('encoder','encoder2'))
+for f in sorted(glob.glob('../fleurs20/*.wav'))[:5]+sorted(glob.glob('../samples/*.wav'))[:5]+['Z']:
+    a=np.zeros(32000,'f4') if f=='Z' else (lambda x:(x if x.ndim==1 else x.mean(1))[:15*16000].astype('f4'))(sf.read(f,dtype='float32')[0]); t=time.time(); x=A.run(None,{'wav':a[None]}); u=time.time(); y=B.run(None,{'wav':a[None]}); print(f[-8:],(x[0]==y[0]).all(),abs(x[1]-y[1]).max(),y[2].shape,x[0].shape,round(u-t,2),round(time.time()-u,2))

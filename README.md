@@ -1,5 +1,8 @@
 # Offline Khmer ↔ English Voice Translator
 
+> ## 📴 Works completely offline
+> **No Wi-Fi. No mobile data. No SIM card. No account.** Everything runs on the device, even in flight mode or far from any signal. You only need the internet once, to download the app.
+
 I'm developing a completely offline Khmer-English voice translation application for Android. I test it on an Amazon Fire Max 11 tablet and a Samsung Galaxy S26 Ultra phone.
 
 This project started as a way to help my family communicate more easily across a language barrier.
@@ -11,6 +14,21 @@ The application is still under development, and I'm looking to connect with othe
 My goal is to create something useful for my family and, eventually, share it with anyone else who might benefit.
 
 Feedback, suggestions, and collaboration are welcome.
+
+## Download
+
+One file. Download it, tap **Install**, open it. The language files are built in, and the app sets itself up.
+
+| | | |
+|---|---|---|
+| **[⬇ Tablet version](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-tablet.apk)** | 1.1 GB | For tablets and most phones |
+| **[⬇ Phone version](https://github.com/Cgerrells/Offline-Khmer-English-Translator/releases/latest/download/KhmerTranslator-phone.apk)** | 2.1 GB | For recent top-end phones with 12 GB of memory or more. Better Khmer to English. |
+
+- **[How to install](INSTALL.md)**, step by step
+- **[How to use it](GUIDE.md)**: conversations, headphones, face-to-face view, names, fixing a line
+- **[How it works](HOW-IT-WORKS.md)**: technical layout of both versions
+
+It's an early test version for Android, free for **non-commercial use**. Tested on two devices only: a Fire Max 11 with LineageOS and a Galaxy S26 Ultra. Translations can be wrong, so don't rely on it for anything important (medical, legal, money or safety).
 
 ## Video
 
@@ -43,3 +61,24 @@ Screens from the Fire Max 11, showing test sentences.
 ![A conversation translated from Khmer to English](screenshots/conversation.png)
 
 <img src="screenshots/upright.png" alt="The same conversation with the tablet held upright" width="400">
+
+## Technical layout
+
+```mermaid
+flowchart LR
+    MIC["Microphone"] --> CLEAN["Find the sentence,<br/>drop noise,<br/>separate voices"]
+    CLEAN --> LANG{"Language?"}
+    LANG -- Khmer --> KM["Two Khmer listeners,<br/>combined"]
+    LANG -- English --> EN["English listener"]
+    KM --> T1["<b>Khmer to English</b><br/>Tablet: NLLB<br/>Phone: Hy-MT3, cut down"]
+    EN --> T2["<b>English to Khmer</b><br/>NLLB on both"]
+    T1 --> OUT["Screen, speaker<br/>or headphones"]
+    T2 --> OUT
+    CLEAN --> WHO["Whose voice?"] --> OUT
+```
+
+The full layout of each version, with every model and the test results, is in [HOW-IT-WORKS.md](HOW-IT-WORKS.md).
+
+## Source code, licences and credits
+
+The app's source code is in [`source/`](source) under the [GNU GPL v3](LICENSE). It stands on other people's work: every model, voice and data set is listed with its author and licence in [CREDITS.md](CREDITS.md). One of the translators (NLLB) may only be used non-commercially, so the download may too.

@@ -1,0 +1,23 @@
+{
+ "lines": [
+  {
+   "speaker": "NEW1",
+   "name": "You",
+   "khmer": "តើអ្នកចូលចិត្តពណ៌មួយណាខ្លាំងជាងគេ?",
+   "english": "Which color do you like best?",
+   "fromEnglish": true
+  },
+  {
+   "speaker": "NEW2",
+   "name": "Grandma",
+   "khmer": "ក្រហមតំណាងឱ្យសេចក្តីស្រឡាញ់និងភាពកក់ក្តៅ",
+   "english": "Red represents love and warmth.",
+   "fromEnglish": false
+  }
+ ],
+ "fix": {
+  "khmer": "តើអ្នកចង់បានតែខ្លះទេ?",
+  "wrongEnglish": "You want some?",
+  "rightEnglish": "Would you like some tea?"
+ }
+}
