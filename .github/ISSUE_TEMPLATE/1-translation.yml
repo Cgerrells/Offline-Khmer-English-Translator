@@ -1,0 +1,51 @@
+name: Wrong translation
+description: The app misheard or mistranslated something
+title: "Translation: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. **This report is public**, so please don't include private conversations, names or recordings. A made-up sentence that shows the same mistake is fine.
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Which way?
+      options:
+        - Khmer to English
+        - English to Khmer
+        - It picked the wrong language
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What was said?
+      description: In Khmer or English. Khmer script is best, but Latin letters are fine.
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What did the app show?
+      description: The translation, and the text below it if you can see it.
+    validations:
+      required: true
+  - type: textarea
+    id: meant
+    attributes:
+      label: What should it have said?
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version?
+      options:
+        - Tablet version
+        - Phone version
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: around
+    attributes:
+      label: Anything else?
+      description: For example your device, noise, several people talking, or how far away the speaker was.

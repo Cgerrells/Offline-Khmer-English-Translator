@@ -81,6 +81,7 @@ Ask people before you save their voice. You can remove saved voices in **Setting
 - The app has no permission to use the internet, so it can't send anything anywhere.
 - Conversations, names, voice samples and fixes are stored only on the device. Uninstalling the app deletes them.
 - If you use **Share** or **Copy transcript**, the text goes wherever you send it.
+- The details are on the [privacy page](PRIVACY.md).
 
 ## Common questions
 

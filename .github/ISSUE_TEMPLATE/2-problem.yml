@@ -1,0 +1,49 @@
+name: Something doesn't work
+description: Installing, crashing, no sound, slow, or anything else
+title: "Problem: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The [install page](https://github.com/Cgerrells/Offline-Khmer-English-Translator/blob/main/INSTALL.md#if-something-goes-wrong) has fixes for common problems.
+
+        **This report is public**, so please hide names and private conversations in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Copy any message on the screen.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Which device?
+      placeholder: For example Samsung Galaxy S26 Ultra, Android 16
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version?
+      options:
+        - Tablet version
+        - Phone version
+        - Not sure
+        - I built it myself
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: For example headphones, free storage space, or a screenshot.

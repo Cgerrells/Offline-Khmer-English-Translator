@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or idea
+    url: https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions
+    about: Ask something or share an idea in Discussions.
+  - name: How to use the app
+    url: https://github.com/Cgerrells/Offline-Khmer-English-Translator/blob/main/GUIDE.md
+    about: Conversations, headphones, face-to-face view, names and fixes.

@@ -59,7 +59,7 @@ The release page lists a SHA-256 code for each file, so you can make sure nothin
 | Nothing happens when people talk | Check that the app may use the microphone: Android **Settings › Apps › Khmer Translator › Permissions**. |
 | The phone version is no better than the tablet version | The app only uses the larger translator on devices with enough memory (about 12 GB). |
 
-Still stuck? Ask in [Discussions](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions).
+Still stuck? [Report the problem](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose) or ask in [Discussions](https://github.com/Cgerrells/Offline-Khmer-English-Translator/discussions).
 
 ## Uninstall
 

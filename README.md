@@ -13,7 +13,7 @@ The application is still under development, and I'm looking to connect with othe
 
 My goal is to create something useful for my family and, eventually, share it with anyone else who might benefit.
 
-Feedback, suggestions, and collaboration are welcome.
+Feedback, suggestions, and collaboration are welcome: see **[how to help](CONTRIBUTING.md)** or **[report a problem](https://github.com/Cgerrells/Offline-Khmer-English-Translator/issues/new/choose)**.
 
 ## Download
 
@@ -27,6 +27,7 @@ One file. Download it, tap **Install**, open it. The language files are built in
 - **[How to install](INSTALL.md)**, step by step
 - **[How to use it](GUIDE.md)**: conversations, headphones, face-to-face view, names, fixing a line
 - **[How it works](HOW-IT-WORKS.md)**: technical layout of both versions
+- **[Privacy](PRIVACY.md)**: what the app keeps on the device
 
 It's an early test version for Android, free for **non-commercial use**. Tested on two devices only: a Fire Max 11 with LineageOS and a Galaxy S26 Ultra. Translations can be wrong, so don't rely on it for anything important (medical, legal, money or safety).
 
